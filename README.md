@@ -31,7 +31,7 @@ Este projeto resolve isso com dois bookmarklets:
 | Favorito              | O que faz                                                                                              |
 | --------------------- | ------------------------------------------------------------------------------------------------------ |
 | **↗️- Save Loc**      | Copia os localizadores atuais do processo para um **lembrete** identificado pelo marcador `eCaTbn459`. |
-| **↙️- Restaura Locs** | Lê esse lembrete e **recadastra** os localizadores no processo.                                        |
+| **↙️- Restores Locs** | Lê esse lembrete e **recadastra** os localizadores no processo.                                        |
 
 > Os nomes dos favoritos não são mandatórios. O usuário poderá escolher qualquer um.
 
@@ -43,7 +43,7 @@ Este projeto resolve isso com dois bookmarklets:
 ## Como funciona
 
 1. **Antes da remessa:** o **↗️- Save Loc** cria no processo um lembrete cujo texto começa com `eCaTbn459:`, seguido dos nomes dos localizadores atuais.
-2. **No retorno:** o **↙️- Restaura Locs** encontra esse lembrete, lê os códigos e pede ao Eproc que inclua os localizadores no processo.
+2. **No retorno:** o **↙️- Restores Locs** encontra esse lembrete, lê os códigos e pede ao Eproc que inclua os localizadores no processo.
 
 O marcador `eCaTbn459` é apenas uma sequência aleatória que identifica o lembrete criado pela ferramenta.
 
@@ -55,7 +55,7 @@ O marcador `eCaTbn459` é apenas uma sequência aleatória que identifica o lemb
 2. A página recarrega e aparece um lembrete com o texto:
    `eCaTbn459: EXEMPLO - Aguardando audiência, EXEMPLO - Prioridade`
 3. Você remete o processo ao CEJUSC normalmente.
-4. O processo retorna. Na página do processo, você clica em **↙️- Restaura Locs**.
+4. O processo retorna. Na página do processo, você clica em **↙️- Restores Locs**.
 5. A página recarrega e os localizadores **"EXEMPLO - Aguardando audiência"** e **"EXEMPLO - Prioridade"** voltam a constar no processo.
 6. Você confere os localizadores e **exclui manualmente** o lembrete `eCaTbn459` (veja [Como usar](#como-usar)).
 
@@ -96,7 +96,7 @@ javascript:(()%3D>%7Bvar S%3D(a%2Cr)%3D>()%3D>%7Btry%7Breturn r%7C%7Ca((r%3D%7Be
 **Nome:**
 
 ```text
-↙️- Restaura Locs
+↙️- Restores Locs
 ```
 
 **URL:**
@@ -123,11 +123,11 @@ Os dois favoritos devem ser acionados **com a página do processo aberta** no Ep
 5. Confira se apareceu o lembrete começando com `eCaTbn459:` e listando os localizadores.
 6. Faça a remessa do processo ao destino normalmente.
 
-### Etapa 2 — quando o processo retornar: ↙️- Restaura Locs
+### Etapa 2 — quando o processo retornar: ↙️- Restores Locs
 
 1. Abra o processo no Eproc.
 2. Confirme que existe **apenas um** lembrete começando com `eCaTbn459:`.
-3. Clique no favorito **↙️- Restaura Locs**.
+3. Clique no favorito **↙️- Restores Locs**.
 4. Aguarde a página recarregar.
 5. Confira, na seção **Localizador(es)**, se os localizadores foram incluídos.
 6. **Exclua manualmente o lembrete `eCaTbn459`.** O bookmarklet não o apaga, e, enquanto ele existir, o **↗️- Save Loc** não criará um novo lembrete nesse processo.
@@ -138,8 +138,8 @@ Os dois favoritos devem ser acionados **com a página do processo aberta** no Ep
 | ---------------------------------------------------------------------------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
 | `O lembrete já existe.`                                                      | ↗️- Save Loc      | Já há um lembrete `eCaTbn459` ativo no processo.                                                                                  | Confira se ele está atualizado. Se quiser salvar de novo, exclua-o, atualize a página (F5) e repita.        |
 | `O lembrete foi excluído, mas a página está desatualizada. Atualize com F5.` | ↗️- Save Loc      | O lembrete foi excluído, mas a página ainda o exibe oculto.                                                                       | Pressione **F5** e clique de novo.                                                                          |
-| `Lembrete não encontrado.`                                                   | ↙️- Restaura Locs | Não há lembrete que comece com `eCaTbn459:`.                                                                                      | Confira se a Etapa 1 foi feita neste processo.                                                              |
-| `Elementos não encontrados: ...`                                             | Ambos             | A página não tem a estrutura esperada (seção de lembretes ausente ou, no caso do ↙️- Restaura Locs, nenhum lembrete no processo). | Verifique se está na página do processo. Se estiver, veja [Limitações](#limitações-e-solução-de-problemas). |
+| `Lembrete não encontrado.`                                                   | ↙️- Restores Locs | Não há lembrete que comece com `eCaTbn459:`.                                                                                      | Confira se a Etapa 1 foi feita neste processo.                                                              |
+| `Elementos não encontrados: ...`                                             | Ambos             | A página não tem a estrutura esperada (seção de lembretes ausente ou, no caso do ↙️- Restores Locs, nenhum lembrete no processo). | Verifique se está na página do processo. Se estiver, veja [Limitações](#limitações-e-solução-de-problemas). |
 | `Erro: ...`                                                                  | Ambos             | Ocorreu uma falha durante a execução.                                                                                             | Anote a mensagem e veja [Solução de problemas](#o-que-fazer-se-algo-falhar).                                |
 
 > [!NOTE]
