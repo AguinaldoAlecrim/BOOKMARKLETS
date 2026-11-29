@@ -147,14 +147,6 @@ Os dois favoritos devem ser acionados **com a página do processo aberta** no Ep
 
 ---
 
-## VÍDEOS
-
-Vídeo 1:
-
-https://github.com/AguinaldoAlecrim/BOOKMARKLETS/raw/refs/heads/main/v2.mp4
-
----
-
 ## Limitações e solução de problemas
 
 ### Limitações
