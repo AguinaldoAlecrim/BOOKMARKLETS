@@ -106,7 +106,7 @@ javascript:(()%3D>%7Bvar S%3D(c%2Co)%3D>()%3D>%7Btry%7Breturn o%7C%7Cc((o%3D%7Be
 ```
 
 > [!TIP]
-> O GitHub não permite links `javascript:` clicáveis, por isso não há botão de arrastar para a barra de favoritos. Uma página de instalação no GitHub Pages, com links arrastáveis, poderia facilitar esse passo: [PREENCHER: link da página de instalação, se for criada].
+> O GitHub não permite links `javascript:` clicáveis, por isso não há botão de arrastar para a barra de favoritos.
 
 ---
 
